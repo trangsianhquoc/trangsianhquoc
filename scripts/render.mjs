@@ -67,8 +67,8 @@ function hero(w,m,h){
     html+=seq(3,i=>rect(w-84+i*19,60,10,10,['#663022','#a83b20','#ff6831'][i],2))
   }
   html+=wordmark(profile.username,start,glyphY,len)
-  html+=txt(mid,m?378:218,profile.tagline,m?20:24,'#fff1e4',600,'middle','label')
-  if(!m)html+=rect(mid+205,202,9,19,'#ff6433',1,'class="cursor"')
+  const cursor=m?'':'<tspan class="cursor" dx="5" fill="#ff6433" font-size="19">▌</tspan>'
+  html+=`<text x="${mid}" y="${m?378:218}" font-size="${m?20:24}" fill="#fff1e4" font-weight="600" text-anchor="middle" class="label">${escape(profile.tagline)}${cursor}</text>`
   return html+'</g>'
 }
 function history(w,m,c){
@@ -232,7 +232,7 @@ function picture(name,alt,width,adaptive){
 }
 const fb=picture('facebook','Facebook — nhắn cho mình','48%',true)
 const gh=picture('github','GitHub — mã nguồn của hồ sơ này','48%',true)
-const description=`Xin chào, mình là ${profile.username}. ${profile.tagline} Capybara đội lá phong. Lịch sử hồ sơ, công cụ và hoạt động GitHub công khai đến ${date(calendar.to)}.`
+const description=`${profile.username} — ${profile.tagline} Capybara đội lá phong. Lịch sử hồ sơ, công cụ và hoạt động GitHub công khai đến ${date(calendar.to)}.`
 const md='<p align="center">\n'+picture('profile',description,'100%',true)+'\n</p>'+
   '\n\n<p align="center">\n<a href="'+profile.facebook+'">'+fb+'</a> \n'+
   '<a href="https://github.com/'+profile.username+'/'+profile.username+'">'+gh+'</a>\n</p>\n\n'+

@@ -2,11 +2,11 @@
 export default {
   username: 'trangsianhquoc',
   facebook: 'https://www.facebook.com/share/1AMMx4aVjR/',
-  tagline: 'Lên GitHub cũng phải thắt cà vạt.',
+  tagline: 'Chào nhé! Mình vẽ bằng code.',
   log: [
-    ['HEAD → main', 'style', 'Capybara diện vest, đội lá phong.'],
-    ['bbda91b', 'feat', 'Mèo ngắm thành phố từ mái nhà.'],
-    ['12.03.2025', 'init', 'Gia nhập GitHub.']
+    ['HEAD → main', 'style', 'Ghép chân dung từ những chấm sáng.'],
+    ['bbda91b', 'feat', 'Thắp đèn cho thành phố pixel.'],
+    ['12.03.2025', 'init', 'Bắt đầu từ một trang trắng.']
   ],
   stack: {
     html5: 'HTML', css: 'CSS', javascript: 'JavaScript', nodedotjs: 'Node.js',
