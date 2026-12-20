@@ -1,6 +1,6 @@
 # Hồ sơ GitHub của trangsianhquoc
 
-Sửa lời chào, các mốc thời gian, công cụ và liên kết trong [profile.config.mjs](../profile.config.mjs). Để đổi chân dung, thay [capybara.webp](../assets/terminal/capybara.webp) bằng một ảnh WebP vuông. Phần chữ ma trận dùng bộ ký tự A–Z và dấu gạch ngang.
+Sửa tên tài khoản, công cụ và liên kết trong [profile.config.mjs](../profile.config.mjs). Để đổi chân dung, thay [capybara.webp](../assets/terminal/capybara.webp) bằng một ảnh WebP vuông. Phần chữ ma trận dùng bộ ký tự A–Z và dấu gạch ngang.
 
 Dùng Node.js 22 trở lên tại thư mục gốc. Không cần cài thư viện npm.
 

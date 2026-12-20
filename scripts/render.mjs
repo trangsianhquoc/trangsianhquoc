@@ -46,8 +46,8 @@ const aside=(x,y,str,c)=>txt(x,y,str,16,c.muted,500,'end','label')
 
 function hero(w,m,h){
   const head=m?240:264, px=m?(w-head)/2:19, py=m?19:12
-  const start=m?23:307, len=w-start-(m?23:34), mid=start+len/2
-  const glyphY=m?297:110
+  const start=m?23:307, len=w-start-(m?23:34)
+  const glyphY=m?297:137
   const corners='M18 0H0v18M'+(head-18)+' 0h18v18M0 '+(head-18)+'v18h18M'+(head-18)+' '+head+'h18v-18'
   let html=`<clipPath id="head"><rect width="${w}" height="${h}" rx="16"/></clipPath>
     <clipPath id="portrait"><rect width="${head}" height="${head}" rx="4"/></clipPath>
@@ -63,28 +63,11 @@ function hero(w,m,h){
     html+=txt(w-16,32,'>_',18,'#ff814f',700,'end')
     html+=txt(w/2,282,'$ whoami',17,'#ffb589',600,'middle')
   }else{
-    html+=command(start,74,'whoami',dark,20)
-    html+=seq(3,i=>rect(w-84+i*19,60,10,10,['#663022','#a83b20','#ff6831'][i],2))
+    html+=command(start,101,'whoami',dark,20)
+    html+=seq(3,i=>rect(w-84+i*19,87,10,10,['#663022','#a83b20','#ff6831'][i],2))
   }
   html+=wordmark(profile.username,start,glyphY,len)
-  const cursor=m?'':'<tspan class="cursor" dx="5" fill="#ff6433" font-size="19">▌</tspan>'
-  html+=`<text x="${mid}" y="${m?378:218}" font-size="${m?20:24}" fill="#fff1e4" font-weight="600" text-anchor="middle" class="label">${escape(profile.tagline)}${cursor}</text>`
   return html+'</g>'
-}
-function history(w,m,c){
-  const y=m?60:72,step=m?59:45
-  let a=command(25,m?33:40,'git log --graph',c,m?20:22)
-  a+=rect(35,y-2,2,2*step+3,c.dim)
-  profile.log.forEach(([id,verb,msg],i)=>{
-    const top=y+step*i
-    let l=rect(30,top-6,12,12,i?c.warm:c.accent,2)
-    if(!i)l+=rect(26,top-10,20,20,c.accent,3,'class="pulse" fill-opacity=".35"')
-    l+=txt(58,top+6,id,m?17:19,c.warm,700)
-    l+=txt(m?207:230,top+6,verb,m?16:18,c.ivory,700)
-    l+=txt(m?58:317,top+(m?31:6),msg,m?17.7:19,c.ink,500,'start','label')
-    a+=`<g class="row" style="--lag:${i*.27}s">${l}</g>`
-  })
-  return a
 }
 function tools(w,m,c){
   const cols=m?4:8, pad=m?19:24, step=(w-pad*2)/cols, side=m?35:38
@@ -168,14 +151,13 @@ function activity(w,m,c){
   return {s,height:Math.ceil(line+19)}
 }
 function body(m,c){
-  const w=m?480:1000,heroH=m?409:288
-  const historyH=m?228:195,stackH=m?265:167,statH=233,gutter=m?12:16
+  const w=m?480:1000,heroH=m?357:288
+  const stackH=m?265:167,statH=233,gutter=m?12:16
   let s=hero(w,m,heroH),y=heroH+gutter
   function full(content,h){
     s+='\n'+group(0,y,panel(0,0,w,h,c)+content)
     y+=h+gutter
   }
-  full(history(w,m,c),historyH)
   full(tools(w,m,c),stackH)
   if(m){
     full(recent(w,c),statH)
@@ -188,7 +170,7 @@ function body(m,c){
   }
   const map=activity(w,m,c)
   full(map.s,map.height)
-  return svg(w,y-gutter,profile.username+' · '+profile.tagline,s)
+  return svg(w,y-gutter,profile.username,s)
 }
 
 function contact(id,label,c,m=false){
@@ -232,7 +214,7 @@ function picture(name,alt,width,adaptive){
 }
 const fb=picture('facebook','Facebook — nhắn cho mình','48%',true)
 const gh=picture('github','GitHub — mã nguồn của hồ sơ này','48%',true)
-const description=`${profile.username} — ${profile.tagline} Capybara đội lá phong. Lịch sử hồ sơ, công cụ và hoạt động GitHub công khai đến ${date(calendar.to)}.`
+const description=`${profile.username} — Capybara đội lá phong. Công cụ và hoạt động GitHub công khai đến ${date(calendar.to)}.`
 const md='<p align="center">\n'+picture('profile',description,'100%',true)+'\n</p>'+
   '\n\n<p align="center">\n<a href="'+profile.facebook+'">'+fb+'</a> \n'+
   '<a href="https://github.com/'+profile.username+'/'+profile.username+'">'+gh+'</a>\n</p>\n\n'+
