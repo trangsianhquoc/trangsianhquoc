@@ -215,7 +215,7 @@ function picture(name,alt,width,adaptive){
 const fb=picture('facebook','Facebook — nhắn cho mình','48%',true)
 const gh=picture('github','GitHub — mã nguồn của hồ sơ này','48%',true)
 const description=`${profile.username} — Capybara đội lá phong. Công cụ và hoạt động GitHub công khai đến ${date(calendar.to)}.`
-const md='<p align="center">\n'+picture('profile',description,'100%',true)+'\n</p>'+
+const md='<p align="center">\n'+picture('profile-compact',description,'100%',true)+'\n</p>'+
   '\n\n<p align="center">\n<a href="'+profile.facebook+'">'+fb+'</a> \n'+
   '<a href="https://github.com/'+profile.username+'/'+profile.username+'">'+gh+'</a>\n</p>\n\n'+
   '<p align="center">\n'+picture('push','git push origin main — Everything up-to-date','100%',true)+'\n</p>\n'
@@ -223,7 +223,7 @@ write('README.md',md)
 for(const [mode,c] of Object.entries({light,dark})){
   for(const small of [false,true]){
     const suffix=(small?'-small':'')+'-'+mode+'.svg'
-    write(out+'profile'+suffix,body(small,c))
+    write(out+'profile-compact'+suffix,body(small,c))
     write(out+'push'+suffix,footer(small,c))
     for(const [id,name] of Object.entries({facebook:'Facebook',github:'GitHub'}))write(out+id+suffix,contact(id,name,c,small))
   }
