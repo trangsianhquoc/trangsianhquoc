@@ -1,0 +1,40 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236" height="69" viewBox="0 0 236 69" role="img" aria-labelledby="title">
+<title id="title">GitHub</title>
+<style>text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.label{font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+@keyframes cursor{0%,44%,100%{opacity:1}55%,88%{opacity:.08}}
+@keyframes reveal{0%,70%,100%{opacity:1}72%,75%{opacity:.26}76%,78%{opacity:.96}79%,80%{opacity:.35}83%{opacity:1}}
+@keyframes noise{0%,69.9%,84%,100%{opacity:0}70%,72%{opacity:.9}73%{opacity:.2}74%,77%{opacity:.82}79%{opacity:.12}81%{opacity:.6}}
+@keyframes wipe{0%,67%,86%,100%{opacity:0;transform:translateX(-322px)}68%{opacity:.94;transform:translateX(-322px)}74%{opacity:.96;transform:translateX(250px)}85%{opacity:.97;transform:translateX(-322px)}}
+@keyframes photo{0%,68%,84%,100%{opacity:1}72%,73%{opacity:.45}75%{opacity:.8}78%{opacity:.6}}
+@keyframes pulse{0%,100%{opacity:.26}48%{opacity:1}}
+@keyframes row{0%,72%,100%{opacity:1}76%{opacity:.15}83%{opacity:1}}
+@keyframes flick{0%,65%,98%,100%{opacity:1}73%{opacity:.35}85%{opacity:1;transform:translateY(-2px)}}
+@keyframes rise{0%,69%,100%{transform:scaleY(1)}75%{transform:scaleY(.06)}}
+@keyframes shine{0%,64%{opacity:0;transform:translateX(-125px)}65%{opacity:.75}80%{opacity:.9}88%,100%{opacity:0;transform:translateX(1070px)}}
+@keyframes load{0%,64%,100%{transform:scaleX(1)}68%{transform:scaleX(.025)}86%{transform:scaleX(1)}}
+@keyframes arrow{0%,70%,100%{transform:translate(0,0)}82%{transform:translate(3px,-3px)}}
+.cursor{animation:cursor 1.25s steps(1) infinite}
+.letters{animation:reveal 8s var(--lag) linear infinite}
+.noise{animation:noise 8s var(--lag) steps(1) infinite}
+.wipe{animation:wipe 8s ease-in-out infinite}
+.photo{animation:photo 8s linear infinite}
+.pulse{animation:pulse 2.6s ease-in-out infinite}
+.row{animation:row 9s var(--lag) ease-in-out infinite}
+.icon{animation:flick 7s var(--lag) ease-in-out infinite}
+.bar{animation:rise 10s var(--lag) ease-in-out infinite}
+.shine{animation:shine 7s linear infinite}
+.load{animation:load 8s steps(48) infinite}
+.arrow{animation:arrow 3s ease-in-out infinite}
+svg:target *{animation:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+  <linearGradient id="ember" x1="0" y1="0" x2=".68" y2="1"><stop stop-color="#ffad65"/><stop offset=".52" stop-color="#ff6932"/><stop offset="1" stop-color="#ff4522"/></linearGradient>
+  <linearGradient id="hot"><stop stop-color="#ff4521"/><stop offset=".7" stop-color="#ff7340"/><stop offset="1" stop-color="#ffc286"/></linearGradient>
+  <linearGradient id="glare"><stop stop-color="#ff5a29" stop-opacity="0"/><stop offset=".84" stop-color="#ff6839" stop-opacity=".6"/><stop offset="1" stop-color="#ffaf59" stop-opacity=".1"/></linearGradient>
+  <radialGradient id="back"><stop stop-color="#2b1612"/><stop offset="1" stop-color="#100f12"/></radialGradient>
+  <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".95" fill="#ff8a53" opacity=".16"/></pattern>
+</defs>
+<rect x="1" y="1" width="234" height="67" rx="10" fill="#fff5e7" stroke="#e8ccae" stroke-width="2"/><g transform="translate(15 20)" ><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#301e18" transform="scale(1.2083333333333333)"/></g><text x="56" y="42" font-size="23" fill="#301e18" font-weight="700" text-anchor="start" class="">GitHub</text><path d="M198 42l16-16m-14 0h14v14" fill="none" stroke="#301e18" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2" class="arrow"/>
+</svg>

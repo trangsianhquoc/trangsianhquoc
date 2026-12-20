@@ -1,19 +1,12 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 700px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/ngay-nho.svg#still">
-    <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="./assets/dem-nho.svg#still">
-    <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="./assets/ngay-nho.svg">
-    <source media="(max-width: 700px)" srcset="./assets/dem-nho.svg">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/ngay.svg#still">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/dem.svg#still">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/ngay.svg">
-    <img src="./assets/dem.svg" width="100%" alt="Xin chào, mình là trangsianhquoc. Ngồi ngắm thành phố cùng mình và mèo một chút nhé?">
-  </picture>
+<picture><source media="(max-width: 740px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/terminal/profile-small-light.svg#still"><source media="(max-width: 740px) and (prefers-reduced-motion: reduce)" srcset="./assets/terminal/profile-small-dark.svg#still"><source media="(max-width: 740px) and (prefers-color-scheme: light)" srcset="./assets/terminal/profile-small-light.svg"><source media="(max-width: 740px)" srcset="./assets/terminal/profile-small-dark.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/terminal/profile-light.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal/profile-dark.svg#still"><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/profile-light.svg"><img src="./assets/terminal/profile-dark.svg" width="100%" alt="Xin chào, mình là trangsianhquoc. Lên GitHub cũng phải thắt cà vạt. Capybara đội lá phong. Lịch sử hồ sơ, công cụ và hoạt động GitHub công khai đến 20.12.2026."></picture>
 </p>
 
 <p align="center">
-  <a href="https://www.facebook.com/share/1AMMx4aVjR/"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/facebook.svg#still">
-    <img src="./assets/facebook.svg" width="440" alt="Kết nối với trangsianhquoc qua Facebook">
-  </picture></a>
+<a href="https://www.facebook.com/share/1AMMx4aVjR/"><picture><source media="(max-width: 740px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/terminal/facebook-small-light.svg#still"><source media="(max-width: 740px) and (prefers-reduced-motion: reduce)" srcset="./assets/terminal/facebook-small-dark.svg#still"><source media="(max-width: 740px) and (prefers-color-scheme: light)" srcset="./assets/terminal/facebook-small-light.svg"><source media="(max-width: 740px)" srcset="./assets/terminal/facebook-small-dark.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/terminal/facebook-light.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal/facebook-dark.svg#still"><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/facebook-light.svg"><img src="./assets/terminal/facebook-dark.svg" width="48%" alt="Facebook — nhắn cho mình"></picture></a> 
+<a href="https://github.com/trangsianhquoc/trangsianhquoc"><picture><source media="(max-width: 740px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/terminal/github-small-light.svg#still"><source media="(max-width: 740px) and (prefers-reduced-motion: reduce)" srcset="./assets/terminal/github-small-dark.svg#still"><source media="(max-width: 740px) and (prefers-color-scheme: light)" srcset="./assets/terminal/github-small-light.svg"><source media="(max-width: 740px)" srcset="./assets/terminal/github-small-dark.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/terminal/github-light.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal/github-dark.svg#still"><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/github-light.svg"><img src="./assets/terminal/github-dark.svg" width="48%" alt="GitHub — mã nguồn của hồ sơ này"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(max-width: 740px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/terminal/push-small-light.svg#still"><source media="(max-width: 740px) and (prefers-reduced-motion: reduce)" srcset="./assets/terminal/push-small-dark.svg#still"><source media="(max-width: 740px) and (prefers-color-scheme: light)" srcset="./assets/terminal/push-small-light.svg"><source media="(max-width: 740px)" srcset="./assets/terminal/push-small-dark.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/terminal/push-light.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal/push-dark.svg#still"><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/push-light.svg"><img src="./assets/terminal/push-dark.svg" width="100%" alt="git push origin main — Everything up-to-date"></picture>
 </p>
